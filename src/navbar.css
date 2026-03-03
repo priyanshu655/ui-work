@@ -1,0 +1,128 @@
+.navbar{
+    width: 100%;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    box-shadow: 1px 1px 10px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+ justify-content: space-around;
+ gap:5rem;
+}
+/* 
+.logo{
+    position: absolute;
+    left:2rem;
+    display: flex;
+    align-items: center;
+    gap:0.5rem;
+}
+.logo div{
+    font-weight: 800;
+}
+
+.center{
+    margin:0 auto;
+    display: flex;
+    position: absolute;
+    left:12rem;
+}
+
+.center2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:2rem;
+}
+
+.center3{
+    display: flex;
+    align-items: center;
+    gap:1.5rem;
+}
+
+
+
+.div-sub{
+    display: flex;
+    align-items: center;
+    gap:5rem;
+    margin-left: 13rem;
+} */
+
+.center{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-right: auto;
+}
+
+.center2{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap:3rem;
+}
+
+.div-sub{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    margin-left: 14rem;
+    gap:2rem;
+}
+
+
+.center3{
+    display:flex;
+    align-items: center;
+    flex-direction: row;
+    gap:2rem;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    margin-left: 2rem;
+    justify-content: center;
+    gap:0.5rem;
+}
+
+.logo div{
+    font-weight: 700;
+}
+
+input{
+  width:20rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+   border-radius: 30px;
+   border: 0.2px solid grey;
+}
+
+.btn-join{
+    height:2.3rem;
+    width:6.8rem;
+    background-color: rgb(0, 81, 255);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.search{
+    position: relative;
+    display: flex;
+}
+
+.btn-join:hover{
+    cursor: pointer;
+}
+
+.center div div:hover{
+    cursor: pointer;
+}
+
+
